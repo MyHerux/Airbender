@@ -1,0 +1,18 @@
+{
+  "name": "csi-pe-daily",
+  "private": true,
+  "type": "module",
+  "description": "Daily 沪深300 / 中证500 PE valuation briefing",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "agent-sdk dev"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.7.5",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "6.0.3"
+  }
+}
